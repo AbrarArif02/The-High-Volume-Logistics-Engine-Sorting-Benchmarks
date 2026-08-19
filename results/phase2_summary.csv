@@ -1,0 +1,3 @@
+Method,Avg time
+Full Sort then slice,5443.31
+Build Heap Partial Extract,1530.69

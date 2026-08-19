@@ -1,0 +1,1 @@
+g++ -std=c++17 -O2 -Iinclude src/main.cpp src/sorting.cpp src/utils.cpp src/phase1.cpp src/phase2.cpp src/phase3.cpp src/bonus.cpp -o The_High-Volume_Logistics_Engine && mkdir -p results && ./The_High-Volume_Logistics_Engine
